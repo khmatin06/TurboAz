@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <title>Turbo.Az</title>
+</head>
+
+<body>
+  <header>
+    <nav class="first-nav">
+      <div class="container">
+        <div class="d-flex">
+          <ul class="sites">
+            <li><a href="#">Tap.az</a></li>
+            <li><a href="#">Bina.az</a></li>
+            <li><a href="#">Boss.az</a></li>
+          </ul>
+          <ul class="elaqe">
+            <li>
+              Dəstək:<a href="#" style="color: #000">(012) 526-47-47 </a>
+            </li>
+            <li><a href="#">Yardım</a></li>
+            <li><a href="#">RU</a></li>
+            <li>
+              <a href="#"><i class="fa-solid fa-comment-dots"></i> Mesajlar
+              </a>
+            </li>
+            <li>
+              <a href="Wishlist.html"> <i class="fa-solid fa-heart"></i> Seçilmişlər </a>
+            </li>
+            <li>
+              <a href="Basket.html"> <i class="fa-solid fa-cart-shopping"></i> Səbət </a>
+            </li>
+            <li>
+              <a href="#"> <i class="fa-solid fa-circle-user"></i> Giriş </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="second-nav">
+      <div class="container">
+        <div class="d-flex">
+          <div class="d-flex">
+            <a href="#" class="logo">TURBO.AZ</a>
+            <ul>
+              <li><a href="#">Bütn elanlar</a></li>
+              <li><a href="#">Dilerlər</a></li>
+              <li><a href="#">Avtokataloq</a></li>
+              <li><a href="#">Moto</a></li>
+              <li><a href="#">Ehtiyat hissələr və aksesuarlar</a></li>
+              <li><a href="#">İcarə</a></li>
+            </ul>
+          </div>
+          <button><i class="fa-solid fa-circle-plus"></i>Yeni Elan</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <!-- FILTER SECTION -->
+    <section class="filters">
+      <div class="filter-row">
+        <select onchange="selectMarka(this)" id="markaSelect">
+          <option>Marka</option>
+        </select>
+        <select onchange="selectModel(this)" disabled id="modelSelect">
+          <option>Model</option>
+        </select>
+
+        <button class="all active">Hamısı</button>
+        <button id="newCarOdometerButton" onclick="filterCarByOdometer('new')">Yeni</button>
+        <button id="oldCarOdometerButton" onclick="filterCarByOdometer('old')">Sürülmüş</button>
+
+        <select id="cities" onchange="filterCarsByCity(this)">
+          <option>Şəhər</option>
+        </select>
+      </div>
+
+      <div class="filter-row">
+        <input type="text" placeholder="Qiymət, min." />
+        <input type="text" placeholder="maks." />
+
+        <select>
+          <option>AZN</option>
+        </select>
+
+        <button>Kredit</button>
+        <button>Barter</button>
+
+        <select>
+          <option>Ban növü</option>
+        </select>
+
+        <input type="text" placeholder="İl, min." />
+        <input type="text" placeholder="Il maks." />
+
+        <button onclick="showCards()" type="button" class="show" disabled>Elanları göstər</button>
+      </div>
+
+      <div class="filter-bottom">
+        <a href="#">Sıfırla</a>
+        <a href="#" class="more">Daha çox filtr</a>
+      </div>
+    </section>
+
+    <h2 class="section-title">PREMIUM ELANLAR</h2>
+
+    <section class="cards">
+      <!-- CARD -->
+    </section>
+    <script src="js/script.js"></script>
+  </main>
+</body>
+
+</html>
